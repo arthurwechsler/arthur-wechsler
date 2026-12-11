@@ -1,0 +1,1 @@
+(() => {const c=window.portfolioContent||{};document.querySelectorAll('[data-caption]').forEach(el=>{el.textContent=(c.captions||{})[el.dataset.caption]||''});const b=document.querySelector('[data-bio]');if(b)b.textContent=c.bio||'';})();
